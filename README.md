@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  <img src="assets/tashin-terminal.gif" width="840" alt="Animated terminal portrait of MD. Naimul Haque Tashin, GitHub @Tashin90">
+  <img src="assets/tashin-terminal.gif" width="600" alt="Animated terminal portrait of MD. Naimul Haque Tashin, GitHub @Tashin90">
 </p>
 
 <h1 align="center"><b>Hi , I'm Md Naimul Haque </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
